@@ -1,21 +1,22 @@
 # Performance Sales Dashboard — v11.2
 
-- Weekly Meeting
-​Satu halaman terpusat untuk kebutuhan weekly review dengan filter kategori (Semua / Device / Acc / VAS), mode tampilan (Total / Per hari), tombol Salin ringkasan WA, dan Cetak / PDF, yang terbagi menjadi 9 bagian:
-​· Ringkasan MTD: KPI utama MTD, grafik Daily Sales bulan ini (sorotan minggu terpilih vs minggu sebelumnya), pencapaian per Area & SPV, sebaran store berdasarkan estimasi, serta performa Channel MTD vs bulan lalu.
-​· Weekly (W vs W-1): KPI mingguan dan perbandingan week-on-week untuk SPV, Store (bisa diurutkan Naik/Turun/Sales), Provinsi & Channel, serta Brand Device.
-​· Produk & Segment: Performa produk device W vs W-1 dan distribusi segmen harga (Entry, Mass, Mid, High, Premium).
-​· Performance VAS: Pencapaian VAS per SPV (sales vs target, estimasi, dan kekurangan) serta Attachment Rate per SPV (mingguan & MTD).
-​· Payment Method: Komposisi metode pembayaran (Blibli Instore, CDR, Cicilan 0%, Microfinance, Trade In) per SPV, Channel, atau Store, lengkap dengan fitur Upload payment (.xlsx/.xls).
-​· Stock & Sales: Matriks WOS device per SPV × Brand.
-​· Capability Frontliner: Ringkasan skor capability program 30-60-90 dan produktivitas MTD per SPV dengan tautan cepat ke halaman Capability FL.
-​· Promotion & Market Condition: Form isian kondisi pasar, perbandingan harga kompetitor, dan promo mingguan yang tersimpan otomatis di browser (localStorage), dengan fitur Salin dari minggu lalu, Export Excel, dan Import Excel.
-​· Executive Summary 5P & Issue: Ringkasan isian 5P dan issue monitoring mingguan.
-​- Capability × Sales Frontliner (Capability FL)
-​Integrasi data Monitoring Frontliner Capability (program 30-60-90) dengan produktivitas sell out per Frontliner:
-​Matriks Skill × Sales & Kuadran: Pengelompokan FL ke dalam kuadran (Bintang, Skill Oke, Sales Oke, Prioritas Coaching) yang dapat diklik untuk memfilter tabel.
-​Analitik & Retensi: Rekap per SPV, rata-rata per aspek capability (Product Knowledge, Need ID, Objection, Closing, Attach), progres 30 → 60 → 90 hari, retensi FL, serta daftar Prioritas Coaching dan tabel lengkap seluruh FL (filter status PASS, IMPROVE, GAP, dan Jatuh tempo).
-​Koneksi Live ke Monitoring: Pengaturan URL Web App & kode akses untuk Sinkron live skor terbaru dan Kirim sell out ke Monitoring langsung dari dashboard.
+## Halaman Weekly Meeting
+
+- **Ringkasan MTD & Grafik Harian**: menampilkan KPI utama MTD, grafik *Daily Sales* dengan sorotan minggu terpilih vs minggu sebelumnya, pencapaian per Area & SPV, sebaran store berdasarkan estimasi, serta performa **Channel MTD** vs bulan lalu.
+- **Perbandingan Weekly (W vs W-1)**: menyajikan KPI mingguan dan perbandingan *week-on-week* untuk **SPV**, **Store** (urut **Turun**, **Naik**, atau **Sales W**), **Provinsi & Channel**, serta **Brand Device**.
+- **Produk & Segment Harga**: membandingkan performa produk device **W vs W-1** serta distribusi segmen harga (**Entry**, **Mass**, **Mid**, **High**, **Premium**).
+- **Performance VAS & Attachment Rate**: menampilkan pencapaian **VAS** per SPV (sales vs target, estimasi, dan kekurangan) serta *Attachment Rate* mingguan dan MTD.
+- **Payment Method**: merinci komposisi metode pembayaran (**Blibli Instore**, **CDR**, **Cicilan 0%**, **Microfinance**, **Trade In**) per SPV, Channel, atau Store, lengkap dengan fitur **Upload payment** (`.xlsx`/`.xls`).
+- **Stock & Sales (WOS)**: menampilkan matriks WOS device per **SPV × Brand** serta ringkasan skor *capability* FL per SPV.
+- **Market, Promo & Executive Summary 5P**: form isian perbandingan harga kompetitor, promo mingguan, ringkasan **5P**, dan *issue monitoring* yang tersimpan otomatis di browser dengan tombol **Salin dari minggu lalu**, **Export Excel**, dan **Import Excel**.
+- **Filter & Bagikan Cepat**: mendukung filter kategori (**Semua**, **Device**, **Acc**, **VAS**), mode tampilan (**Total** / **Per hari**), tombol **Salin ringkasan WA**, dan **Cetak / PDF**.
+
+## Halaman Capability FL (Capability × Sales Frontliner)
+
+- **Matriks Skill × Sales & Kuadran**: memetakan skor program **30-60-90** terhadap produktivitas *sell out* per Frontliner ke dalam kuadran **Bintang**, **Skill Oke**, **Sales Oke**, dan **Prioritas Coaching** yang dapat diklik untuk memfilter data.
+- **Analitik Capability & Retensi**: menampilkan rekap per SPV, rata-rata per aspek (*Product Knowledge*, *Need ID*, *Objection*, *Closing*, *Attach*), progres **30 → 60 → 90**, serta metrik retensi Frontliner.
+- **Prioritas Coaching & Tabel FL**: menyusun daftar prioritas *coaching* dan tabel seluruh Frontliner dengan filter status (**PASS**, **IMPROVE**, **GAP**, **Jatuh tempo**) serta kotak pencarian nama FL atau store.
+- **Koneksi Live ke Monitoring**: mendukung pengaturan URL Web App dan kode akses untuk **Sinkron live** skor terbaru serta **Kirim sell out ke Monitoring** langsung dari dashboard.
 
 # Performance Sales Dashboard — v11.0
 
