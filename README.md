@@ -1,10 +1,10 @@
 <div align="center">
 
-<h1>Dashboard Sales Performance</h1>
+<h2>Dashboard Sales Performance</h2>
 
-<img src="https://img.shields.io/badge/versi-11.5-2563eb?style=for-the-badge" alt="versi 11.5"> <img src="https://img.shields.io/badge/status-online-16a34a?style=for-the-badge" alt="status online"> <img src="https://img.shields.io/badge/akses-login-dc2626?style=for-the-badge" alt="akses login">
+<p><img src="https://img.shields.io/badge/versi-11.5-2563eb?style=flat-square" alt="versi 11.5"> <img src="https://img.shields.io/badge/status-online-16a34a?style=flat-square" alt="status online"> <img src="https://img.shields.io/badge/akses-login-dc2626?style=flat-square" alt="akses login"></p>
 
-<a href="#baru">Yang baru</a> · <a href="#halaman">Halaman</a> · <a href="#akses">Akses</a>
+<p><a href="#baru">Yang baru</a> · <a href="#halaman">Halaman</a> · <a href="#akses">Akses</a></p>
 
 </div>
 
