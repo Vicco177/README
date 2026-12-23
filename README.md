@@ -8,14 +8,6 @@
 
 </div>
 
-```js
-const dashboard = {
-  version: "11.5",
-  region: "Banten × West Java",
-  status: "online",
-};
-```
-
 Dashboard untuk memantau target, penjualan, stok, dan insentif per SPV, store, dan frontliner.
 
 <a id="baru"></a>
