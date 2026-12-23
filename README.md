@@ -1,4 +1,21 @@
-# Performance Sales Dashboard — v11.5
+```text
+ ____  ____  ____
+|  _ \/ ___||  _ \
+| | | \___ \| |_) |
+| |_| |___) |  __/
+|____/|____/|_|      v11.5
+
+root@region-a:~$ ./dashboard --start
+[ OK ] Memuat modul sales ..........
+[ OK ] Sinkron target & stok .......
+[ OK ] Verifikasi login ............
+[ ## ] ACCESS GRANTED
+
+> Banten × West Java
+> STATUS: ONLINE_
+```
+
+# Dashboard Sales Performance — v11.5
 
 Dashboard untuk memantau target, penjualan, stok, dan insentif per SPV, store, dan frontliner.
 
