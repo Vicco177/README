@@ -1,8 +1,29 @@
-# Dashboard Sales Performance — v11.5
+<div align="center">
+
+<h1>Dashboard Sales Performance</h1>
+
+<img src="https://img.shields.io/badge/versi-11.5-2563eb?style=for-the-badge" alt="versi 11.5"> <img src="https://img.shields.io/badge/status-online-16a34a?style=for-the-badge" alt="status online"> <img src="https://img.shields.io/badge/akses-login-dc2626?style=for-the-badge" alt="akses login">
+
+<a href="#baru">Yang baru</a> · <a href="#halaman">Halaman</a> · <a href="#akses">Akses</a>
+
+</div>
+
+```js
+const dashboard = {
+  version: "11.5",
+  region: "Banten × West Java",
+  status: "online",
+};
+```
 
 Dashboard untuk memantau target, penjualan, stok, dan insentif per SPV, store, dan frontliner.
 
-## Yang baru di v11.5
+<a id="baru"></a>
+
+## 🚀 Riwayat versi
+
+<details markdown="1" open>
+<summary><b>v11.5</b></summary>
 
 **Daily**
 - Penjualan realtime per type produk (filter SPV dan store, pencarian, Share WA Top 1–5 per SPV)
@@ -31,7 +52,10 @@ Dashboard untuk memantau target, penjualan, stok, dan insentif per SPV, store, d
 - Sidebar desktop bisa diciutkan
 - Filter store terkunci pada akun Store
 
-## Yang baru di v11.2
+</details>
+
+<details markdown="1">
+<summary><b>v11.2</b></summary>
 
 **Weekly Meeting (halaman baru)**
 - KPI MTD, grafik Daily Sales, pencapaian Area & SPV, sebaran store, Channel MTD
@@ -49,7 +73,10 @@ Dashboard untuk memantau target, penjualan, stok, dan insentif per SPV, store, d
 - Daftar prioritas coaching dan tabel FL dengan filter status
 - Sinkron live dan kirim sell out ke Monitoring
 
-## Yang baru di v11.0
+</details>
+
+<details markdown="1">
+<summary><b>v11.0</b></summary>
 
 **Tema Material You**
 - 6 warna: Default, Sunset, Emerald, Yellow, Aurora, Pink
@@ -68,7 +95,10 @@ Dashboard untuk memantau target, penjualan, stok, dan insentif per SPV, store, d
 - Tombol versi pindah ke atas rail
 - Jarak ikon, kontras, dan tipografi diperbaiki
 
-## Yang baru di v10.0
+</details>
+
+<details markdown="1">
+<summary><b>v10.0</b></summary>
 
 **Tampilan**
 - Desain kaca, font baru, mode gelap
@@ -87,7 +117,11 @@ Dashboard untuk memantau target, penjualan, stok, dan insentif per SPV, store, d
 - Kartu By SPV menampilkan semua SPV
 - Ukuran update turun dari 9,8 MB ke 0,8 MB
 
-## Halaman
+</details>
+
+<a id="halaman"></a>
+
+## 🧭 Halaman
 
 | Halaman | Isi |
 |---|---|
@@ -108,14 +142,18 @@ Dashboard untuk memantau target, penjualan, stok, dan insentif per SPV, store, d
 | Laporan SPV | Cetak / PDF |
 | Upload Data | Unggah penjualan dan stok |
 
-## Fitur Umum
+<a id="fitur"></a>
+
+## ⚙️ Fitur Umum
 
 - Filter SPV, provinsi, channel, store, frontliner, brand, dan kategori
 - Export Excel dan Share WA (di halaman tertentu)
 - Cek kualitas data dan Insight AI
 - Mode Terang / Gelap / Glass dan 6 warna tema
 
-## Akses
+<a id="akses"></a>
+
+## 🔐 Akses
 
 - Wajib login.
 - Akun SPV hanya melihat datanya sendiri, kecuali total harian semua SPV di Daily.
