@@ -1,128 +1,122 @@
-# Performance Sales Dashboard — v11.2
+# Performance Sales Dashboard — v11.5
 
-## Halaman Weekly Meeting
+Dashboard untuk memantau target, penjualan, stok, dan insentif per SPV, store, dan frontliner.
 
-- **Ringkasan MTD & Grafik Harian**: menampilkan KPI utama MTD, grafik *Daily Sales* dengan sorotan minggu terpilih vs minggu sebelumnya, pencapaian per Area & SPV, sebaran store berdasarkan estimasi, serta performa **Channel MTD** vs bulan lalu.
-- **Perbandingan Weekly (W vs W-1)**: menyajikan KPI mingguan dan perbandingan *week-on-week* untuk **SPV**, **Store** (urut **Turun**, **Naik**, atau **Sales W**), **Provinsi & Channel**, serta **Brand Device**.
-- **Produk & Segment Harga**: membandingkan performa produk device **W vs W-1** serta distribusi segmen harga (**Entry**, **Mass**, **Mid**, **High**, **Premium**).
-- **Performance VAS & Attachment Rate**: menampilkan pencapaian **VAS** per SPV (sales vs target, estimasi, dan kekurangan) serta *Attachment Rate* mingguan dan MTD.
-- **Payment Method**: merinci komposisi metode pembayaran (**Blibli Instore**, **CDR**, **Cicilan 0%**, **Microfinance**, **Trade In**) per SPV, Channel, atau Store, lengkap dengan fitur **Upload payment** (`.xlsx`/`.xls`).
-- **Stock & Sales (WOS)**: menampilkan matriks WOS device per **SPV × Brand** serta ringkasan skor *capability* FL per SPV.
-- **Market, Promo & Executive Summary 5P**: form isian perbandingan harga kompetitor, promo mingguan, ringkasan **5P**, dan *issue monitoring* yang tersimpan otomatis di browser dengan tombol **Salin dari minggu lalu**, **Export Excel**, dan **Import Excel**.
-- **Filter & Bagikan Cepat**: mendukung filter kategori (**Semua**, **Device**, **Acc**, **VAS**), mode tampilan (**Total** / **Per hari**), tombol **Salin ringkasan WA**, dan **Cetak / PDF**.
+## Yang baru di v11.5
 
-## Halaman Capability FL (Capability × Sales Frontliner)
+**Daily**
+- Penjualan realtime per type produk (filter SPV dan store, pencarian, Share WA Top 1–5 per SPV)
+- Penjualan per kategori: Harian/MTD per SPV, Channel, Store, atau SPV · Store
+- Download XLSX dan Share WA tabel kategori
 
-- **Matriks Skill × Sales & Kuadran**: memetakan skor program **30-60-90** terhadap produktivitas *sell out* per Frontliner ke dalam kuadran **Bintang**, **Skill Oke**, **Sales Oke**, dan **Prioritas Coaching** yang dapat diklik untuk memfilter data.
-- **Analitik Capability & Retensi**: menampilkan rekap per SPV, rata-rata per aspek (*Product Knowledge*, *Need ID*, *Objection*, *Closing*, *Attach*), progres **30 → 60 → 90**, serta metrik retensi Frontliner.
-- **Prioritas Coaching & Tabel FL**: menyusun daftar prioritas *coaching* dan tabel seluruh Frontliner dengan filter status (**PASS**, **IMPROVE**, **GAP**, **Jatuh tempo**) serta kotak pencarian nama FL atau store.
-- **Koneksi Live ke Monitoring**: mendukung pengaturan URL Web App dan kode akses untuk **Sinkron live** skor terbaru serta **Kirim sell out ke Monitoring** langsung dari dashboard.
+**Weekly Meeting**
+- LoB Apple (iPhone, Macbook, Apple Watch, AirPods) W vs W-1
+- LoB Type per tipe produk tanpa memisahkan warna
+- Share WA laporan Apple dan LoB, catatan laporan bisa diisi sendiri
 
-# Performance Sales Dashboard — v11.0
+**Brand - AR & ASP**
+- Insurance & Provider: unit, sales, kekurangan, estimasi
+- Perbandingan MTD terhadap Januari 2025
+- Share WA Tracking Samsung & VAS (MTD dan Daily)
 
-Dashboard performa penjualan untuk memantau target, sales harian, produk terlaris, stok, dan insentif per SPV, toko, dan frontliner. Versi 11.0 menghadirkan kustomisasi tema **Material You**, halaman **Product** (*Device Only* & *Store MONO/MULTI*), penyempurnaan **Top Ranking**, serta perbaikan desain dan tata letak desktop.
+**Product**
+- Tab LoB Apple dengan filter tipe LoB, MONO/MULTI, SPV, dan store
+
+**RANKING**
+- Top 10 per channel, termasuk tab LAINNYA
+- Kontribusi per channel dan daftar lengkap store dengan pencarian
+
+**Tampilan & Akun**
+- Mode Glass
+- Sidebar desktop bisa diciutkan
+- Filter store terkunci pada akun Store
+
+## Yang baru di v11.2
+
+**Weekly Meeting (halaman baru)**
+- KPI MTD, grafik Daily Sales, pencapaian Area & SPV, sebaran store, Channel MTD
+- W vs W-1 per SPV, Store, Provinsi, Channel, dan Brand
+- Produk dan segment harga: Entry, Mass, Mid, High, Premium
+- VAS per SPV dan attachment rate (mingguan/MTD)
+- Payment method (Blibli Instore, CDR, Cicilan 0%, Microfinance, Trade In) dan upload file
+- WOS per SPV × Brand dan ringkasan capability FL
+- Form market, promo, 5P, dan issue monitoring (Export/Import Excel)
+- Filter kategori, mode Total/Per hari, Salin ringkasan WA, Cetak/PDF
+
+**Capability FL (halaman baru)**
+- Matriks skill × sales: Bintang, Skill Oke, Sales Oke, Prioritas Coaching
+- Rekap per SPV, skor per aspek, progres 30-60-90, retensi
+- Daftar prioritas coaching dan tabel FL dengan filter status
+- Sinkron live dan kirim sell out ke Monitoring
 
 ## Yang baru di v11.0
 
-### Pilihan Tema & Material You
-- Panel **Pilihan Tema (MATERIAL YOU)** tersedia langsung dari ikon palet di rail navigasi desktop maupun menu HP/Tools, lengkap dengan tombol **Hide** untuk menyembunyikan panel saat tidak digunakan.
-- Mendukung pergantian mode **Terang** dan **Gelap** secara instan.
-- Tersedia **6 palet warna Material You**: **Default**, **Sunset**, **Emerald**, **Yellow**, **Aurora**, dan **Pink** yang mengubah aksen tombol, grafik, dan kartu secara menyeluruh.
-- Preferensi mode dan palet warna tersimpan otomatis di browser.
+**Tema Material You**
+- 6 warna: Default, Sunset, Emerald, Yellow, Aurora, Pink
+- Mode Terang/Gelap, pilihan tersimpan di browser
 
-### Tab Product (Type Product & Sell Out)
-- **Top 10 Product Device**: menampilkan 10 produk terlaris (1 SKU per model, khusus kategori *Device*) dengan pengurutan berdasarkan **Value** atau **Qty** serta kotak pencarian cepat.
-- **Filter Tipe Store & Brand**: mendukung filter **Semua Store**, **MONO**, dan **MULTI**, serta filter **7 Brand Utama** (Apple, Samsung, Huawei, Xiaomi, Oppo, Vivo, Infinix).
-- **Tarikan hasil otomatis**: data produk otomatis memprioritaskan data tertanam terbaru dan sinkron langsung dengan filter aktif (Provinsi, Channel, SPV, Toko, dan Brand).
-- **Kontribusi By Brand & Tabel Detail**: grafik kontribusi brand yang dapat diklik untuk memfilter produk, serta tabel detail lengkap dengan persentase **Sell Out**.
-- **Kategori Store MONO & MULTI**: ringkasan jumlah store, qty, value, serta persentase **Sell Out MONO** dan **Sell Out MULTI** beserta daftar tokonya.
-- **Export & Bagikan**: tersedia tombol **Export CSV** dan **Gambar WA** untuk membagikan rekap produk langsung ke WhatsApp.
+**Product (halaman baru)**
+- Top 10 produk device berdasarkan Value atau Qty
+- Filter MONO/MULTI dan 7 brand utama
+- Kontribusi brand, tabel detail, dan sell out
+- Export CSV dan Gambar WA
 
-### Top Ranking (RANKING Nasional)
-- Penyempurnaan tampilan peringkat nasional per channel (kartu Top 3, proporsi terhadap peringkat #1, dan bar kontribusi channel) agar lebih bersih dan mudah dipindai.
-- Tetap mendukung cetak cepat lewat **Unduh Excel Nasional** (`.xlsx`) dan **Gambar WA** siap kirim ke WhatsApp.
+**Top Ranking**
+- Kartu Top 3 dan bar kontribusi channel yang lebih rapi
 
-### Perbaikan Desain & Tata Letak Desktop
-- **Badge versi di paling atas rail desktop**: tombol versi pada mode desktop dipindahkan ke bagian paling atas rail kiri (di atas ikon Summary) agar langsung terlihat dan mudah diklik.
-- **Penyesuaian tinggi rail & responsivitas**: jarak antar-ikon pada rail desktop disesuaikan untuk layar beresolusi lebih pendek agar seluruh menu navigasi dan tombol tema muat rapi tanpa terpotong.
-- **Konsistensi visual kartu & tabel**: penyempurnaan kontras, spasi, dan tipografi pada kartu kaca (*glass*) di mode terang maupun gelap.
-
----
+**Desktop**
+- Tombol versi pindah ke atas rail
+- Jarak ikon, kontras, dan tipografi diperbaiki
 
 ## Yang baru di v10.0
 
-### Tampilan baru bergaya kaca
-- Latar gradasi lembut dan kartu kaca (*glass*).
-- Font baru, dan judul tiap halaman memakai aksen huruf miring.
-- Tersedia mode gelap lewat menu **Tools**.
+**Tampilan**
+- Desain kaca, font baru, mode gelap
+- Rail navigasi di desktop, menu melayang di HP
+- Bar atas: pencarian, notifikasi toko, menu Tools
 
-### Rail navigasi dan bar atas
-- Di desktop, menu pindah ke **rail ikon navy** di sisi kiri.
-- Bar atas berisi posisi halaman, waktu update terakhir, pencarian, lonceng **toko perlu perhatian**, dan menu **Tools**.
+**Summary**
+- Monitor Penjualan: sales harian vs bulan lalu, butuh per hari, tab provinsi
+- Grafik mini pada KPI Target, Sales MTD, dan Kekurangan
 
-### Monitor Penjualan
-Kartu navy di halaman **Summary** yang menampilkan:
-- garis sales harian bulan ini dibandingkan bulan lalu,
-- batas **butuh per hari** untuk mengejar target,
-- empat angka kunci,
-- tab provinsi.
+**Laporan**
+- Excel dan Gambar WA untuk Daily per kategori dan Top Ranking
 
-### KPI dengan grafik mini
-- **Target**: laju kumulatif dibandingkan target.
-- **Sales MTD**: tren harian.
-- **Kekurangan**: batang harian dibandingkan angka butuh per hari.
-
-### Tampilan HP
-- Judul halaman di pita navy.
-- Kartu ringkasan gelap.
-- Menu bawah yang melayang.
-
-### Cetak Update Sales dan Top Ranking (Excel & WhatsApp)
-Laporan harian dan peringkat kini bisa dicetak dan dibagikan langsung dari dashboard:
-- **Daily — Update Sales**
-  - **Unduh Excel Kategori**: laporan harian per kategori dalam file `.xlsx` (judul otomatis berisi tanggal dan jam update).
-  - **Gambar WA**: tabel kategori dibuat jadi gambar, lalu bisa dibagikan atau disalin langsung ke WhatsApp.
-- **RANKING — Top Ranking**
-  - **Unduh Excel Nasional**: peringkat nasional per channel dalam file `.xlsx`.
-  - **Gambar WA**: gambar peringkat siap kirim ke WhatsApp.
-- Di Daily, filter yang sedang aktif ikut tercantum di judul laporan, sehingga hasil cetak sesuai dengan yang tampil di layar.
-
-## Perbaikan tambahan
-
-- **Layout menyesuaikan ukuran layar.** Di monitor lebar, konten kini memenuhi layar (batas 2200 px) dan jarak kiri-kanan mengikuti lebar layar, sehingga tidak ada lagi ruang kosong di samping.
-- **Daily: kartu "By SPV" menampilkan semua SPV.** Akun SPV tetap hanya melihat data tokonya sendiri di bagian lain, tetapi kartu ini menunjukkan total harian seluruh SPV beserta kontribusinya, dengan baris SPV sendiri tersorot. Data yang dikirim hanya total sales dan unit per SPV per tanggal.
-- **Pembaruan lebih ringan.** Riwayat bulanan dipisah dari data harian dan template dikompresi, sehingga ukuran unggahan tiap pembaruan turun dari sekitar 9,8 MB menjadi sekitar 0,8 MB.
+**Perbaikan**
+- Layout menyesuaikan layar lebar
+- Kartu By SPV menampilkan semua SPV
+- Ukuran update turun dari 9,8 MB ke 0,8 MB
 
 ## Halaman
 
 | Halaman | Isi |
 |---|---|
-| Summary | Ringkasan target, sales MTD, achievement, estimasi akhir bulan, dan Monitor Penjualan |
-| Daily | Penjualan harian, perbandingan dengan bulan lalu, dan ringkasan per SPV, channel, serta kategori |
-| Trend Sales | Tren mingguan |
-| SPV | Performa per SPV |
+| Summary | Target, sales MTD, achievement, estimasi |
+| Daily | Penjualan harian |
+| Weekly Meeting | Review mingguan |
+| Trend Sales | Tren bulanan dan mingguan |
+| SPV | Performa SPV |
 | RANKING | Peringkat nasional |
-| By Category Brand – AR & ASP | Attach rate dan ASP per kategori dan brand |
-| Product | Top 10 Product Device, kontribusi by brand, sell out, dan kategori store MONO & MULTI |
-| Channel | Performa per channel |
-| Toko | Performa per toko |
-| Frontliner | Performa per frontliner |
-| Stock & Sales | Stok dan penjualan |
-| Laporan SPV | Laporan per SPV |
+| Brand - AR & ASP | Attach rate dan ASP |
+| Product | Produk terlaris dan sell out |
+| Channel | Performa channel |
+| Store | Performa store |
+| Frontliner | Performa frontliner |
+| Capability FL | Skill × sales dan coaching |
+| Stock & Sales | Stok, WOS, relokasi |
 | Insentif KPI | Perhitungan insentif |
-| Upload Data | Unggah ekspor penjualan dan stok |
+| Laporan SPV | Cetak / PDF |
+| Upload Data | Unggah penjualan dan stok |
 
-## Menu Tools
+## Fitur Umum
 
-- Yang baru di versi ini
-- Upload data
-- Cek kualitas data (toko tanpa target, hari kosong, usia stok)
-- Insight AI (ringkasan dan analisa otomatis)
-- Pilihan Tema & Mode Gelap / Terang (Material You)
-- Keluar / Logout
+- Filter SPV, provinsi, channel, store, frontliner, brand, dan kategori
+- Export Excel dan Share WA (di halaman tertentu)
+- Cek kualitas data dan Insight AI
+- Mode Terang / Gelap / Glass dan 6 warna tema
 
-## Akses dan keamanan
+## Akses
 
-- Login diperlukan untuk membuka dashboard.
-- Akun SPV hanya melihat data wilayahnya sendiri. Penyaringan dilakukan di server sebelum data dikirim ke browser.
-- Repositori ini tidak menyertakan data penjualan, data akun, maupun kredensial.
+- Wajib login.
+- Akun SPV hanya melihat datanya sendiri, kecuali total harian semua SPV di Daily.
+- Akun Store terkunci pada store-nya.
